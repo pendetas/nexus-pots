@@ -1,0 +1,14 @@
+# Build output
+/build/
+/dist/
+
+# NetBeans local user state
+/nbproject/private/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+*.log
+
+# Local dependency drops, if used
+/lib/*.jar

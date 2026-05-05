@@ -1,0 +1,6 @@
+SM001,Sales,Manager,Demo Branch,0100000001,demo-sm-001
+PM001,Purchase,Manager,Demo Branch,0100000002,demo-pm-001
+FM001,Finance,Manager,Demo Branch,0100000003,demo-fm-001
+AM001,Admin,Manager,Demo Branch,0100000004,demo-am-001
+SM002,Sales,Assistant,Demo Branch,0100000005,demo-sm-002
+IM001,Inventory,Manager,Demo Branch,0100000006,demo-im-001

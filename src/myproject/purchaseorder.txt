@@ -1,0 +1,31 @@
+PO001,PR012,I010,Cabinet,S002,Northstar Furnishings,2024-12-13,110.0,800.0,88000.0,Approve
+PO002,PR011,I009,Fan,S004,Brightline Electronics,2024-12-11,120.0,12.0,1440.0,Approve
+PO003,PR005,I021,Portable Fan,S007,Evergreen Appliances,2024-12-16,600.0,800.0,480000.0,Rejected
+PO004,PR012,I010,Cabinet,S002,Northstar Furnishings,2024-12-13,110.0,800.0,88000.0,Approve
+PO005,PR011,I009,Fan,S004,Brightline Electronics,2024-12-11,120.0,12.0,1440.0,Approve
+PO006,PR012,I010,Cabinet,S002,Northstar Furnishings,2024-12-13,110.0,800.0,88000.0,Approve
+PO007,PR015,I022,Utility Trolley,S043,Demo Logistics,2024-12-27,136.0,800.0,108800.0,Approve
+PO008,PR015,I022,Utility Trolley,S043,Demo Logistics,2024-12-06,136.0,800.0,108800.0,Approve
+PO009,PR014,I010,Cabinet,S002,Northstar Furnishings,2024-12-13,122.0,800.0,97600.0,Approve
+PO010,PR007,I011,Couch,S008,Prime Living Supply,2024-12-08,220.0,800.0,176000.0,Approve
+PO011,PR012,I010,Cabinet,S002,Northstar Furnishings,2024-12-13,110.0,800.0,88000.0,Approve
+PO012,PR011,I009,Fan,S004,Brightline Electronics,2024-12-03,120.0,12.0,1440.0,Approve
+PO013,PR005,I021,Portable Fan,S007,Evergreen Appliances,2024-12-12,600.0,800.0,480000.0,Approve
+PO014,PR004,I007,Shovel,S006,Summit Hardware,2024-12-11,100.0,900.0,90000.0,Rejected
+PO015,PR003,I012,Refrigerator,S009,Bluewave Equipment,2024-12-13,700.0,800.0,560000.0,Rejected
+PO016,PR005,I016,Oven,S005,Harbor Kitchenware,2024-12-17,100.0,800.0,80000.0,Approve
+PO017,PR004,I022,Utility Trolley,S043,Demo Logistics,2024-12-19,100.0,800.0,80000.0,Pending
+PO018,PR003,I018,Stove,S009,Bluewave Equipment,2024-12-20,100.0,800.0,80000.0,Pending
+PO019,PR002,I018,Stove,S009,Bluewave Equipment,2024-12-04,200.0,800.0,160000.0,Pending
+PO022,PR003,I012,Refrigerator,S009,Bluewave Equipment,2024-12-11,200.0,111.0,22200.0,Pending
+PO023,PR001,I010,Cabinet,S002,Northstar Furnishings,2024-12-13,1121.0,800.0,896800.0,Pending
+PO024,PR002,I012,Refrigerator,S009,Bluewave Equipment,2024-12-20,100.0,700.0,70000.0,Pending
+PO025,PR001,I004,Table,S002,Northstar Furnishings,2024-12-05,10.0,100.0,1000.0,Pending
+PO029,PR002,I009,Fan,S004,Brightline Electronics,2024-12-11,4.0,100.0,400.0,Rejected
+PO030,PR008,I023,Window Panel,S008,Prime Living Supply,2024-12-23,100.0,800.0,80000.0,Rejected
+PO031,PR008,I023,Window Panel,S008,Prime Living Supply,2024-12-23,100.0,800.0,80000.0,Approve
+PO032,PR016,I015,Bookshelf,S003,Vertex Home Goods,2024-12-30,100.0,800.0,80000.0,Approve
+PO033,PR015,I008,Microwave,S007,Evergreen Appliances,2024-12-01,100.0,800.0,80000.0,Approve
+PO034,PR011,I015,Bookshelf,S003,Vertex Home Goods,2024-12-24,100.0,800.0,80000.0,Approve
+PO035,PR016,I022,Utility Trolley,S043,Demo Logistics,2024-12-22,100.0,800.0,80000.0,Pending
+PO036,PR010,I022,Utility Trolley,S043,Demo Logistics,2024-12-24,100.0,700.0,70000.0,Pending

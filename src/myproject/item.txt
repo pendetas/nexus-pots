@@ -1,0 +1,22 @@
+I001,Chair,S001,Atlas Office Supply,50,Low
+I003,Sink,S005,Harbor Kitchenware,70,Low
+I004,Table,S002,Northstar Furnishings,50,Low
+I005,Lamp,S003,Vertex Home Goods,30,Low
+I007,Shovel,S006,Summit Hardware,60,Low
+I008,Microwave,S007,Evergreen Appliances,50,Low
+I009,Fan,S004,Brightline Electronics,80,Low
+I010,Cabinet,S002,Northstar Furnishings,656,In Stock
+I011,Couch,S008,Prime Living Supply,440,In Stock
+I012,Refrigerator,S009,Bluewave Equipment,220,In Stock
+I013,Blender,S010,Metro Wholesale,90,Low
+I014,Toaster,S011,Cedar Retail Supply,130,In Stock
+I016,Oven,S005,Harbor Kitchenware,650,In Stock
+I017,Freezer,S006,Summit Hardware,150,In Stock
+I018,Stove,S009,Bluewave Equipment,80,Low
+I019,Iron,S010,Metro Wholesale,20,Low
+I020,Chandelier,S007,Evergreen Appliances,200,In Stock
+I021,Portable Fan,S007,Evergreen Appliances,2600,In Stock
+I022,Utility Trolley,S043,Demo Logistics,100,Low
+I023,Window Panel,S008,Prime Living Supply,150,In Stock
+I024,Display Table,S007,Evergreen Appliances,120,In Stock
+I025,Toast Maker,S007,Evergreen Appliances,800,In Stock

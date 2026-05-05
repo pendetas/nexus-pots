@@ -1,0 +1,21 @@
+S001,Atlas Office Supply,Metro District,0101000001
+S002,Northstar Furnishings,Metro District,0101000002
+S003,Vertex Home Goods,Metro District,0101000003
+S004,Brightline Electronics,Metro District,0101000004
+S005,Harbor Kitchenware,Metro District,0101000005
+S006,Summit Hardware,Metro District,0101000006
+S007,Evergreen Appliances,Metro District,0101000007
+S008,Prime Living Supply,Metro District,0101000008
+S009,Bluewave Equipment,Metro District,0101000009
+S010,Metro Wholesale,Metro District,0101000010
+S011,Cedar Retail Supply,Metro District,0101000011
+S012,Pioneer Fixtures,Metro District,0101000012
+S013,Orion Distribution,Metro District,0101000013
+S014,Nova Trade Supply,Metro District,0101000014
+S015,Apex Store Goods,Metro District,0101000015
+S016,Meridian Furnishings,Metro District,0101000016
+S017,Central Depot,Metro District,0101000017
+S018,Urban Market Supply,Metro District,0101000018
+S019,Keystone Partners,Metro District,0101000019
+S020,Pacific Retail Source,Metro District,0101000020
+S043,Demo Logistics,Metro District,0101000043
